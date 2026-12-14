@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+cookies.txt
+
+# Local backup files
+app.py.before_stage3
+quizquest_app_stage3.py
+quizquest_app_stage3_testcopy.py

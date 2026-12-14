@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizQuest - Take Quiz</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <h1>QuizQuest</h1>
+            <button id="logoutButton" class="secondary-button">Logout</button>
+        </header>
+
+        <main class="panel">
+            <div class="quiz-top">
+                <h2 id="quizTitle">Loading quiz...</h2>
+                <div class="timer" id="quizTimer">Loading timer...</div>
+            </div>
+
+            <p id="quizMessage"></p>
+
+            <form id="quizForm">
+                <div id="questionsContainer"></div>
+
+                <button type="submit" id="submitButton">
+                    Submit Quiz
+                </button>
+            </form>
+
+            <div id="resultBox" hidden>
+                <h2>Quiz Submitted!</h2>
+                <p id="scoreText"></p>
+                <button type="button" id="dashboardButton">
+                    Back to Dashboard
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/js/quiz.js"></script>
+</body>
+</html>

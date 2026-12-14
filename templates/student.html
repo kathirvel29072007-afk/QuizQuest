@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizQuest - Student Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="topbar">
+        <h2>QuizQuest <span>Student</span></h2>
+        <button id="logoutButton" class="logout-button">Logout</button>
+    </header>
+
+    <main class="dashboard">
+        <section class="welcome">
+            <h1>Welcome, Student!</h1>
+            <p>Choose your quiz and test your knowledge.</p>
+        </section>
+
+        <section class="panel">
+            <h2>Available Quizzes</h2>
+            <div id="quizList">Loading quizzes...</div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/student.js') }}"></script>
+</body>
+</html>

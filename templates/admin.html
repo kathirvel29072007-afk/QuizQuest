@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizQuest - Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="topbar">
+        <h2>QuizQuest <span>Admin</span></h2>
+        <button id="logoutButton" class="logout-button">Logout</button>
+    </header>
+
+    <main class="dashboard">
+        <section class="welcome">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Manage quizzes, students and examination results.</p>
+            </div>
+        </section>
+
+        <section class="stats-grid">
+            <article class="stat-card">
+                <p>Total Quizzes</p>
+                <h2 id="quizCount">0</h2>
+            </article>
+            <article class="stat-card">
+                <p>Total Students</p>
+                <h2 id="studentCount">0</h2>
+            </article>
+        </section>
+
+        <section class="panel">
+            <h2>Create New Quiz</h2>
+            <form id="createQuizForm" class="dashboard-form">
+                <label>Quiz Title</label>
+                <input name="title" required maxlength="200" placeholder="Enter quiz title">
+
+                <label>Start Time</label>
+                <input name="start_time" type="datetime-local" required>
+
+                <label>End Time</label>
+                <input name="end_time" type="datetime-local" required>
+
+                <label>Duration (minutes)</label>
+                <input name="duration_minutes" type="number" min="1" required>
+
+                <button type="submit">Create Quiz</button>
+                <p id="quizMessage" class="message"></p>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Manage Quizzes</h2>
+            <div id="quizList">Loading quizzes...</div>
+        </section>
+
+        <section class="panel">
+    <h2>Add Questions</h2>
+
+    <form id="addQuestionForm" class="dashboard-form">
+        <label>Select Quiz</label>
+        <select name="quiz_id" id="questionQuiz" required>
+            <option value="">Select a quiz</option>
+        </select>
+
+        <label>Question</label>
+        <textarea name="question_text" required
+            placeholder="Enter your question"></textarea>
+
+        <label>Option A</label>
+        <input name="option_a" required placeholder="Enter option A">
+
+        <label>Option B</label>
+        <input name="option_b" required placeholder="Enter option B">
+
+        <label>Option C</label>
+        <input name="option_c" required placeholder="Enter option C">
+
+        <label>Option D</label>
+        <input name="option_d" required placeholder="Enter option D">
+
+        <label>Correct Answer</label>
+        <select name="correct_option" required>
+            <option value="">Select correct answer</option>
+            <option value="a">Option A</option>
+            <option value="b">Option B</option>
+            <option value="c">Option C</option>
+            <option value="d">Option D</option>
+        </select>
+
+        <label>Points</label>
+        <input name="points" type="number" min="1" value="1" required>
+
+        <button type="submit">Add Question</button>
+        <p id="questionMessage" class="message"></p>
+    </form>
+</section>
+
+        <section class="panel">
+            <h2>Create Student Account</h2>
+            <form id="createStudentForm" class="dashboard-form">
+                <label>Username</label>
+                <input name="username" required maxlength="50">
+
+                <label>Temporary Password</label>
+                <input name="password" type="password" minlength="8" required>
+
+                <button type="submit">Create Student</button>
+                <p id="studentMessage" class="message"></p>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Student Accounts</h2>
+            <div id="studentList">Loading students...</div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+</body>
+</html>

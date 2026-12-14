@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizQuest - Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="login-body">
+    <main class="login-container">
+        <section class="login-card">
+            <div class="brand-icon">Q</div>
+            <h1>QuizQuest</h1>
+            <p class="subtitle">Your knowledge. Your challenge.</p>
+
+            <form id="loginForm">
+                <label for="username">Username</label>
+                <input id="username" name="username" type="text"
+                       placeholder="Enter your username" required>
+
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password"
+                       placeholder="Enter your password" required>
+
+                <button type="submit" id="loginButton">Sign In</button>
+                <p id="loginMessage" class="message"></p>
+            </form>
+        </section>
+        <p class="footer-text">QuizQuest · Online Examination System</p>
+    </main>
+    <script src="{{ url_for('static', filename='js/login.js') }}"></script>
+</body>
+</html>

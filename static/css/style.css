@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f3f5fb;
+    color: #172033;
+}
+
+.login-body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #101b3f, #354ca0, #6879d8);
+}
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+.login-card {
+    background: white;
+    padding: 42px 35px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.brand-icon {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 18px;
+    display: grid;
+    place-items: center;
+    border-radius: 17px;
+    background: #4258c5;
+    color: white;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.login-card h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #7b8499;
+    margin-bottom: 30px;
+}
+
+.login-card form {
+    text-align: left;
+}
+
+.login-card label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 17px 0 8px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce1ed;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+.login-card input:focus {
+    border-color: #4258c5;
+    box-shadow: 0 0 0 3px rgba(66, 88, 197, 0.12);
+}
+
+.login-card button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #4258c5;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.login-card button:hover {
+    background: #3045ad;
+}
+
+.login-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.message {
+    min-height: 22px;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #d13b4b;
+}
+
+.footer-text {
+    color: #e0e5ff;
+    font-size: 13px;
+    margin-top: 22px;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 32px 24px;
+    }
+}
+
+/* Dashboard layout */
+.topbar {
+    min-height: 70px;
+    padding: 15px 5%;
+    background: #172554;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.topbar h2 span {
+    color: #a5b4fc;
+    font-size: 14px;
+    margin-left: 8px;
+}
+
+.logout-button {
+    padding: 10px 18px;
+    background: #fff;
+    color: #172554;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.dashboard {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+.welcome {
+    margin-bottom: 25px;
+}
+
+.welcome h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    color: #778198;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card, .panel {
+    background: white;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(20, 35, 70, 0.06);
+}
+
+.stat-card p {
+    color: #778198;
+    margin-bottom: 10px;
+}
+
+.stat-card h2 {
+    font-size: 30px;
+    color: #4258c5;
+}
+
+.panel {
+    margin-bottom: 25px;
+}
+
+.panel h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.dashboard-form {
+    max-width: 600px;
+}
+
+.dashboard-form label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 15px 0 7px;
+}
+
+.dashboard-form input,
+.dashboard-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce1ed;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.dashboard-form button,
+.action-button {
+    margin-top: 18px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #4258c5;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.action-button {
+    margin: 4px;
+}
+
+.danger-button {
+    background: #d13b4b;
+}
+
+.quiz-item, .student-item {
+    padding: 16px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.quiz-item:last-child, .student-item:last-child {
+    border-bottom: none;
+}
+
+.item-meta {
+    color: #778198;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.message:empty {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .dashboard {
+        width: 94%;
+        margin: 22px auto;
+    }
+
+    .welcome h1 {
+        font-size: 25px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+}
